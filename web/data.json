@@ -2,15 +2,15 @@
   "regions": {
     "uk": {
       "region": "uk",
-      "as_of": "2026-11-26",
+      "as_of": "2026-11-28",
       "phase": "downturn",
       "headline": "Downturn: the squeeze, society under strain",
       "levelling_off": false,
       "stability": "strained",
       "household": {
         "index": 36,
-        "level": -0.7,
-        "momentum": -0.034,
+        "level": -0.695,
+        "momentum": -0.04,
         "signals": [
           {
             "id": "gfk",
@@ -71,21 +71,21 @@
             "id": "unemployment",
             "name": "Unemployment",
             "latest": 4.6,
-            "previous": 4.9,
+            "previous": 4.7,
             "normal": 5.5,
             "score": 0.6,
-            "momentum": 0.2,
+            "momentum": 0.07,
             "band": "better than normal",
             "leading": false
           },
           {
             "id": "bank_rate",
             "name": "Bank Rate",
-            "latest": 4.0,
+            "latest": 3.75,
             "previous": 3.75,
             "normal": 2.5,
-            "score": -0.75,
-            "momentum": -0.12,
+            "score": -0.62,
+            "momentum": -0.0,
             "band": "worse than normal",
             "leading": false
           },
@@ -114,11 +114,11 @@
           {
             "id": "saving_ratio",
             "name": "Household saving ratio (high = caution)",
-            "latest": 8.8,
-            "previous": 8.6,
+            "latest": 9.0,
+            "previous": 8.7,
             "normal": 8.0,
-            "score": -0.27,
-            "momentum": -0.07,
+            "score": -0.33,
+            "momentum": -0.1,
             "band": "near normal",
             "leading": false
           }
@@ -126,8 +126,8 @@
       },
       "society": {
         "index": 33,
-        "level": -0.854,
-        "momentum": 0.239,
+        "level": -0.831,
+        "momentum": 0.124,
         "signals": [
           {
             "id": "house_earnings",
@@ -144,21 +144,21 @@
             "id": "youth_unemployment",
             "name": "Youth unemployment (16 to 24)",
             "latest": 15.1,
-            "previous": 16.2,
+            "previous": 15.6,
             "normal": 14.0,
             "score": -0.37,
-            "momentum": 0.37,
+            "momentum": 0.17,
             "band": "near normal",
             "leading": false
           },
           {
             "id": "gilt_10y",
             "name": "10-year gilt yield (state finance strain)",
-            "latest": 5.37,
-            "previous": null,
+            "latest": 5.2497,
+            "previous": 5.3714,
             "normal": 3.5,
-            "score": -1.44,
-            "momentum": null,
+            "score": -1.35,
+            "momentum": 0.09,
             "band": "worse than normal",
             "leading": false
           },
@@ -242,7 +242,7 @@
               {
                 "label": "Society lens strained",
                 "lit": true,
-                "value": -0.854
+                "value": -0.831
               },
               {
                 "label": "Trust falling or unrest rising",
@@ -272,12 +272,12 @@
               {
                 "label": "No rate cut",
                 "lit": true,
-                "value": -0.12
+                "value": -0.0
               },
               {
                 "label": "Society lens improving",
                 "lit": true,
-                "value": 0.239
+                "value": 0.124
               },
               {
                 "label": "No sharp rise in unrest",
@@ -302,12 +302,12 @@
               {
                 "label": "Household lens improving",
                 "lit": false,
-                "value": -0.034
+                "value": -0.04
               },
               {
                 "label": "Society lens strained",
                 "lit": true,
-                "value": -0.854
+                "value": -0.831
               },
               {
                 "label": "Trust falling or unrest rising",
@@ -332,7 +332,7 @@
               {
                 "label": "Bank Rate cut",
                 "lit": false,
-                "value": -0.12
+                "value": -0.0
               },
               {
                 "label": "Confidence rising",
@@ -342,7 +342,7 @@
               {
                 "label": "Society lens out of the strained zone",
                 "lit": false,
-                "value": -0.854
+                "value": -0.831
               }
             ]
           }
@@ -351,5 +351,5 @@
       "readings_file": "data/readings/uk/2026-11.json"
     }
   },
-  "generated": "2026-11-26"
+  "generated": "2026-11-28"
 }
